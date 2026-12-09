@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ascii-banner.svg" width="100%" alt="Alejandro Vazquez - pixel banner" />
+  <img src="assets/ascii-banner-v4.svg" width="100%" alt="Alejandro Vazquez - pixel banner" />
 </p>
 
 ### 🎒 INVENTORY
