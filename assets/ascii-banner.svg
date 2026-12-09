@@ -1,31 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="100%" role="img" aria-label="Terminal: Alejandro Vazquez, game dev y full-stack, Buenos Aires, contacto vazquezale82@gmail.com">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="100%" role="img" aria-label="Terminal de Alejandro Vazquez: game dev full-stack, Buenos Aires, 44, top languages, contacto vazquezale82@gmail.com">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1a1a2e"/>
       <stop offset="1" stop-color="#0f0f1e"/>
     </linearGradient>
   </defs>
-  <rect width="1000" height="380" rx="12" fill="url(#bg)"/>
-  <rect x="8" y="8" width="984" height="364" rx="8" fill="none" stroke="#ffd300" stroke-width="4"/>
+  <rect width="1000" height="470" rx="12" fill="url(#bg)"/>
+  <rect x="8" y="8" width="984" height="454" rx="8" fill="none" stroke="#ffd300" stroke-width="4"/>
   <g font-family="'Courier New', ui-monospace, monospace" font-weight="bold" shape-rendering="crispEdges">
     <text x="40" y="52" fill="#00e5ff" font-size="22" letter-spacing="2">1UP 000420</text>
     <text x="960" y="52" fill="#ffd300" font-size="22" letter-spacing="2" text-anchor="end">HI 999999</text>
 
-    <text x="40" y="100" fill="#39ff14" font-size="24">alejandro@arcade:~$</text>
-    <text x="335" y="100" fill="#e6e6e6" font-size="24">whoami</text>
-    <text x="40" y="130" fill="#9aa0b4" font-size="24">alejandro vazquez</text>
+    <text x="40" y="96" fill="#39ff14" font-size="22">alejandro@arcade:~$</text>
+    <text x="305" y="96" fill="#e6e6e6" font-size="22">whoami</text>
+    <text x="40" y="124" fill="#9aa0b4" font-size="22">alejandro vazquez</text>
 
-    <text x="40" y="170" fill="#39ff14" font-size="24">alejandro@arcade:~$</text>
-    <text x="335" y="170" fill="#e6e6e6" font-size="24">role</text>
-    <text x="40" y="200" fill="#9aa0b4" font-size="24">game dev · full-stack</text>
+    <text x="40" y="160" fill="#39ff14" font-size="22">alejandro@arcade:~$</text>
+    <text x="305" y="160" fill="#e6e6e6" font-size="22">mode</text>
+    <text x="40" y="188" fill="#9aa0b4" font-size="22">game dev · full-stack</text>
 
-    <text x="40" y="240" fill="#39ff14" font-size="24">alejandro@arcade:~$</text>
-    <text x="335" y="240" fill="#e6e6e6" font-size="24">status</text>
-    <text x="40" y="270" fill="#9aa0b4" font-size="24">buenos aires · building games</text>
+    <text x="40" y="224" fill="#39ff14" font-size="22">alejandro@arcade:~$</text>
+    <text x="305" y="224" fill="#e6e6e6" font-size="22">zone</text>
+    <text x="40" y="252" fill="#9aa0b4" font-size="22">buenos aires · lives 44</text>
 
-    <text x="40" y="310" fill="#39ff14" font-size="24">alejandro@arcade:~$</text>
-    <text x="335" y="310" fill="#e6e6e6" font-size="24">contact</text>
-    <text x="40" y="340" fill="#00e5ff" font-size="24">vazquezale82@gmail.com</text>
-    <text x="40" y="364" fill="#9aa0b4" font-size="20">github.com/Vazquez-Alejandro</text>
+    <text x="40" y="288" fill="#39ff14" font-size="22">alejandro@arcade:~$</text>
+    <text x="305" y="288" fill="#e6e6e6" font-size="22">langs</text>
+    <text x="40" y="316" fill="#c0c0ff" font-size="21">HTML 21.5% · Python 18.0% · JavaScript 15.1%</text>
+    <text x="40" y="344" fill="#c0c0ff" font-size="21">CSS 12.3% · C# 12.3% · TypeScript 11.2% · Java 9.6%</text>
+
+    <text x="40" y="380" fill="#39ff14" font-size="22">alejandro@arcade:~$</text>
+    <text x="305" y="380" fill="#e6e6e6" font-size="22">contact</text>
+    <text x="40" y="408" fill="#00e5ff" font-size="22">vazquezale82@gmail.com</text>
+    <text x="40" y="436" fill="#9aa0b4" font-size="20">github.com/Vazquez-Alejandro</text>
   </g>
 </svg>
