@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 740" width="100%" role="img" aria-label="Player 1: Alejandro Vazquez, game dev full-stack, Buenos Aires, level 44, high scores y contacto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1a2e"/>
+      <stop offset="1" stop-color="#0f0f1e"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="740" rx="12" fill="url(#bg)"/>
+  <rect x="8" y="8" width="984" height="724" rx="8" fill="none" stroke="#ffd300" stroke-width="12" opacity="0.12"/>
+  <rect x="8" y="8" width="984" height="724" rx="8" fill="none" stroke="#ffd300" stroke-width="4"/>
+  <rect x="24" y="70" width="952" height="580" rx="12" fill="#12122a" stroke="#00e5ff" stroke-width="2" opacity="1"/>
+  <rect width="1000" height="740" rx="12" fill="url(#scan)" opacity="0.08" pointer-events="none"/>
+
+  <g font-family="'Courier New', ui-monospace, monospace" font-weight="bold" shape-rendering="crispEdges">
+    <text x="40" y="48" fill="#00e5ff" font-size="22" letter-spacing="2">1UP 000420</text>
+    <text x="960" y="48" fill="#ffd300" font-size="22" letter-spacing="2" text-anchor="end">HI 999999</text>
+
+    <g fill="#39ff14" opacity="1"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="78" y="104" width="14" height="14"/><rect x="162" y="104" width="14" height="14"/>
+      <rect x="92" y="118" width="14" height="14"/><rect x="148" y="118" width="14" height="14"/>
+      <rect x="78" y="132" width="14" height="14"/><rect x="92" y="132" width="14" height="14"/><rect x="106" y="132" width="14" height="14"/><rect x="120" y="132" width="14" height="14"/><rect x="134" y="132" width="14" height="14"/><rect x="148" y="132" width="14" height="14"/><rect x="162" y="132" width="14" height="14"/>
+      <rect x="64" y="146" width="14" height="14"/><rect x="78" y="146" width="14" height="14"/><rect x="106" y="146" width="14" height="14"/><rect x="120" y="146" width="14" height="14"/><rect x="134" y="146" width="14" height="14"/><rect x="162" y="146" width="14" height="14"/><rect x="176" y="146" width="14" height="14"/>
+      <rect x="50" y="160" width="14" height="14"/><rect x="64" y="160" width="14" height="14"/><rect x="78" y="160" width="14" height="14"/><rect x="92" y="160" width="14" height="14"/><rect x="106" y="160" width="14" height="14"/><rect x="120" y="160" width="14" height="14"/><rect x="134" y="160" width="14" height="14"/><rect x="148" y="160" width="14" height="14"/><rect x="162" y="160" width="14" height="14"/><rect x="176" y="160" width="14" height="14"/><rect x="190" y="160" width="14" height="14"/>
+      <rect x="50" y="174" width="14" height="14"/><rect x="78" y="174" width="14" height="14"/><rect x="92" y="174" width="14" height="14"/><rect x="106" y="174" width="14" height="14"/><rect x="120" y="174" width="14" height="14"/><rect x="134" y="174" width="14" height="14"/><rect x="148" y="174" width="14" height="14"/><rect x="162" y="174" width="14" height="14"/><rect x="190" y="174" width="14" height="14"/>
+      <rect x="50" y="188" width="14" height="14"/><rect x="78" y="188" width="14" height="14"/><rect x="162" y="188" width="14" height="14"/><rect x="190" y="188" width="14" height="14"/>
+      <rect x="92" y="202" width="14" height="14"/><rect x="106" y="202" width="14" height="14"/><rect x="134" y="202" width="14" height="14"/><rect x="148" y="202" width="14" height="14"/>
+    </g><g fill="#39ff14" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/><rect x="78" y="104" width="14" height="14"/><rect x="162" y="104" width="14" height="14"/>
+<rect x="50" y="118" width="14" height="14"/><rect x="92" y="118" width="14" height="14"/><rect x="148" y="118" width="14" height="14"/><rect x="190" y="118" width="14" height="14"/>
+<rect x="50" y="132" width="14" height="14"/><rect x="78" y="132" width="14" height="14"/><rect x="92" y="132" width="14" height="14"/><rect x="106" y="132" width="14" height="14"/><rect x="120" y="132" width="14" height="14"/><rect x="134" y="132" width="14" height="14"/><rect x="148" y="132" width="14" height="14"/><rect x="162" y="132" width="14" height="14"/><rect x="190" y="132" width="14" height="14"/>
+<rect x="50" y="146" width="14" height="14"/><rect x="64" y="146" width="14" height="14"/><rect x="78" y="146" width="14" height="14"/><rect x="106" y="146" width="14" height="14"/><rect x="120" y="146" width="14" height="14"/><rect x="134" y="146" width="14" height="14"/><rect x="162" y="146" width="14" height="14"/><rect x="176" y="146" width="14" height="14"/><rect x="190" y="146" width="14" height="14"/>
+<rect x="50" y="160" width="14" height="14"/><rect x="64" y="160" width="14" height="14"/><rect x="78" y="160" width="14" height="14"/><rect x="92" y="160" width="14" height="14"/><rect x="106" y="160" width="14" height="14"/><rect x="120" y="160" width="14" height="14"/><rect x="134" y="160" width="14" height="14"/><rect x="148" y="160" width="14" height="14"/><rect x="162" y="160" width="14" height="14"/><rect x="176" y="160" width="14" height="14"/><rect x="190" y="160" width="14" height="14"/>
+<rect x="64" y="174" width="14" height="14"/><rect x="78" y="174" width="14" height="14"/><rect x="92" y="174" width="14" height="14"/><rect x="106" y="174" width="14" height="14"/><rect x="120" y="174" width="14" height="14"/><rect x="134" y="174" width="14" height="14"/><rect x="148" y="174" width="14" height="14"/><rect x="162" y="174" width="14" height="14"/><rect x="176" y="174" width="14" height="14"/>
+<rect x="78" y="188" width="14" height="14"/><rect x="162" y="188" width="14" height="14"/>
+<rect x="64" y="202" width="14" height="14"/><rect x="176" y="202" width="14" height="14"/></g>
+
+    <text x="240" y="116" fill="#ffd300" font-size="30" letter-spacing="4">PLAYER 1</text>
+    <rect x="420" y="94" width="12" height="24" fill="#39ff14">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="952" y="116" fill="#ff004c" font-size="24" letter-spacing="2" text-anchor="end">LV. 44</text>
+
+    <text x="240" y="160" fill="#00e5ff" font-size="16">NAME</text>
+    <text x="340" y="160" fill="#e6e6e6" font-size="20">ALEJANDRO VAZQUEZ</text>
+    <text x="240" y="192" fill="#00e5ff" font-size="16">CLASS</text>
+    <text x="340" y="192" fill="#e6e6e6" font-size="20">GAME DEV · FULL-STACK</text>
+    <text x="240" y="224" fill="#00e5ff" font-size="16">ZONE</text>
+    <text x="340" y="224" fill="#e6e6e6" font-size="20">BUENOS AIRES</text>
+
+    <line x1="48" y1="252" x2="952" y2="252" stroke="#ffd300" stroke-width="2" stroke-dasharray="6 6" opacity="0.35"/>
+
+    <text x="48" y="282" fill="#39ff14" font-size="18" letter-spacing="3">HIGH SCORES</text>
+
+    <text x="52" y="312" fill="#9aa0b4" font-size="15">1</text>
+    <text x="88" y="312" fill="#e6e6e6" font-size="17">HTML</text>
+    <rect x="300" y="301" width="200" height="12" rx="2" fill="#ffd300"/>
+    <text x="516" y="312" fill="#c0c0ff" font-size="15">21.5%</text>
+
+    <text x="52" y="339" fill="#9aa0b4" font-size="15">2</text>
+    <text x="88" y="339" fill="#e6e6e6" font-size="17">PYTHON</text>
+    <rect x="300" y="328" width="167" height="12" rx="2" fill="#39ff14"/>
+    <text x="516" y="339" fill="#c0c0ff" font-size="15">18.0%</text>
+
+    <text x="52" y="366" fill="#9aa0b4" font-size="15">3</text>
+    <text x="88" y="366" fill="#e6e6e6" font-size="17">JAVASCRIPT</text>
+    <rect x="300" y="355" width="140" height="12" rx="2" fill="#00e5ff"/>
+    <text x="516" y="366" fill="#c0c0ff" font-size="15">15.1%</text>
+
+    <text x="52" y="393" fill="#9aa0b4" font-size="15">4</text>
+    <text x="88" y="393" fill="#e6e6e6" font-size="17">CSS</text>
+    <rect x="300" y="382" width="114" height="12" rx="2" fill="#ff004c"/>
+    <text x="516" y="393" fill="#c0c0ff" font-size="15">12.3%</text>
+
+    <text x="52" y="420" fill="#9aa0b4" font-size="15">5</text>
+    <text x="88" y="420" fill="#e6e6e6" font-size="17">C#</text>
+    <rect x="300" y="409" width="114" height="12" rx="2" fill="#ff9f1c"/>
+    <text x="516" y="420" fill="#c0c0ff" font-size="15">12.3%</text>
+
+    <text x="52" y="447" fill="#9aa0b4" font-size="15">6</text>
+    <text x="88" y="447" fill="#e6e6e6" font-size="17">TYPESCRIPT</text>
+    <rect x="300" y="436" width="104" height="12" rx="2" fill="#b28dff"/>
+    <text x="516" y="447" fill="#c0c0ff" font-size="15">11.2%</text>
+
+    <text x="52" y="474" fill="#9aa0b4" font-size="15">7</text>
+    <text x="88" y="474" fill="#e6e6e6" font-size="17">JAVA</text>
+    <rect x="300" y="463" width="89" height="12" rx="2" fill="#4d9fff"/>
+    <text x="516" y="474" fill="#c0c0ff" font-size="15">9.6%</text>
+
+    <text x="48" y="508" fill="#39ff14" font-size="18" letter-spacing="3">SKILLS</text>
+    <text x="48" y="532" fill="#c0c0ff" font-size="15">TS · JS · PYTHON · JAVA · C# · GODOT · HTML · CSS</text>
+    <text x="48" y="554" fill="#c0c0ff" font-size="15">REACT · SPRING · FLASK · FASTAPI · POSTGRESQL · MYSQL</text>
+
+    <text x="48" y="582" fill="#39ff14" font-size="18" letter-spacing="3">CONTACT</text>
+    <text x="48" y="606" fill="#00e5ff" font-size="17">vazquezale82@gmail.com</text>
+    <text x="48" y="628" fill="#9aa0b4" font-size="15">github.com/Vazquez-Alejandro</text>
+
+    <circle cx="64" cy="694" r="13" fill="#ffd300" stroke="#1a1a2e" stroke-width="3"/>
+    <text x="64" y="700" fill="#1a1a2e" font-size="16" text-anchor="middle">$</text>
+    <text x="88" y="701" fill="#00e5ff" font-size="18" letter-spacing="1">INSERT COIN</text>
+
+    <text x="500" y="702" fill="#ffd300" font-size="22" letter-spacing="2" text-anchor="middle">▶ PRESS START</text>
+    <rect x="596" y="683" width="11" height="20" fill="#39ff14">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="936" y="701" fill="#ff004c" font-size="18" text-anchor="end">♥ LIVES 44</text>
+  </g>
+</svg>
