@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="100%" role="img" aria-label="Terminal de Alejandro Vazquez: game dev full-stack, Buenos Aires, 44, lenguajes, stack, contacto vazquezale82@gmail.com">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1a2e"/>
+      <stop offset="1" stop-color="#0f0f1e"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.9"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="640" rx="12" fill="url(#bg)"/>
+  <rect x="8" y="8" width="984" height="624" rx="8" fill="none" stroke="#ffd300" stroke-width="12" opacity="0.12"/>
+  <rect x="8" y="8" width="984" height="624" rx="8" fill="none" stroke="#ffd300" stroke-width="4"/>
+  <rect width="1000" height="640" rx="12" fill="url(#scan)" opacity="0.07" pointer-events="none"/>
+  <g font-family="'Courier New', ui-monospace, monospace" font-weight="bold" shape-rendering="crispEdges">
+    <text x="40" y="52" fill="#00e5ff" font-size="22" letter-spacing="2">1UP 000420</text>
+    <text x="960" y="52" fill="#ffd300" font-size="22" letter-spacing="2" text-anchor="end">HI 999999</text>
+
+    <text x="40" y="96" fill="#39ff14" font-size="21">alejandro@arcade:~$</text>
+    <text x="295" y="96" fill="#e6e6e6" font-size="21">whoami</text>
+    <text x="40" y="122" fill="#9aa0b4" font-size="21">alejandro vazquez</text>
+
+    <text x="40" y="158" fill="#39ff14" font-size="21">alejandro@arcade:~$</text>
+    <text x="295" y="158" fill="#e6e6e6" font-size="21">mode</text>
+    <text x="40" y="184" fill="#9aa0b4" font-size="21">game dev · full-stack</text>
+
+    <text x="40" y="220" fill="#39ff14" font-size="21">alejandro@arcade:~$</text>
+    <text x="295" y="220" fill="#e6e6e6" font-size="21">zone</text>
+    <text x="40" y="246" fill="#9aa0b4" font-size="21">buenos aires · lives 44</text>
+
+    <text x="40" y="282" fill="#39ff14" font-size="21">alejandro@arcade:~$</text>
+    <text x="295" y="282" fill="#e6e6e6" font-size="21">langs</text>
+    <text x="40" y="308" fill="#c0c0ff" font-size="20">HTML 21.5% · Python 18.0% · JavaScript 15.1%</text>
+    <text x="40" y="334" fill="#c0c0ff" font-size="20">CSS 12.3% · C# 12.3% · TypeScript 11.2% · Java 9.6%</text>
+
+    <text x="40" y="370" fill="#39ff14" font-size="21">alejandro@arcade:~$</text>
+    <text x="295" y="370" fill="#e6e6e6" font-size="21">stack</text>
+    <text x="40" y="396" fill="#c0c0ff" font-size="20">TypeScript · JavaScript · Python · Java · C#</text>
+    <text x="40" y="422" fill="#c0c0ff" font-size="20">Godot · HTML · CSS · React · Spring · Flask</text>
+    <text x="40" y="448" fill="#c0c0ff" font-size="20">FastAPI · PostgreSQL · MySQL</text>
+
+    <text x="40" y="484" fill="#39ff14" font-size="21">alejandro@arcade:~$</text>
+    <text x="295" y="484" fill="#e6e6e6" font-size="21">contact</text>
+    <text x="40" y="510" fill="#00e5ff" font-size="21">vazquezale82@gmail.com</text>
+    <text x="40" y="536" fill="#9aa0b4" font-size="20">github.com/Vazquez-Alejandro</text>
+
+    <line x1="40" y1="566" x2="960" y2="566" stroke="#ffd300" stroke-width="2" stroke-dasharray="6 6" opacity="0.35"/>
+
+    <circle cx="64" cy="600" r="13" fill="#ffd300" stroke="#1a1a2e" stroke-width="3"/>
+    <text x="64" y="606" fill="#1a1a2e" font-size="16" text-anchor="middle">$</text>
+    <text x="88" y="607" fill="#00e5ff" font-size="18" letter-spacing="1">INSERT COIN</text>
+
+    <text x="500" y="608" fill="#ffd300" font-size="22" letter-spacing="2" text-anchor="middle">▶ PRESS START</text>
+    <rect x="596" y="589" width="11" height="20" fill="#39ff14">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="936" y="607" fill="#ff004c" font-size="18" text-anchor="end">♥ LIVES 44</text>
+  </g>
+</svg>
